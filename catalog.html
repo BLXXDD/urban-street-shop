@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URBAN STREET - Каталог</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo">URBAN<span>STREET</span></a>
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li><a href="index.html" class="nav__link">Главная</a></li>
+                        <li><a href="catalog.html" class="nav__link active">Каталог</a></li>
+                        <li><a href="#contacts" class="nav__link">Контакты</a></li>
+                        <li><a href="cart.html" class="nav__link cart-link">🛒 Корзина <span class="cart-count" id="cart-count">0</span></a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="catalog">
+        <div class="container">
+            <div class="catalog__header">
+                <h1 class="section-title">Каталог</h1>
+                <div class="filters">
+                    <select id="brand-filter" class="filter-select">
+                        <option value="">Все бренды</option>
+                        <option value="Nike">Nike</option>
+                        <option value="Adidas">Adidas</option>
+                        <option value="Levi's">Levi's</option>
+                        <option value="New Balance">New Balance</option>
+                    </select>
+                    <select id="category-filter" class="filter-select">
+                        <option value="">Все категории</option>
+                        <option value="футболки">Футболки</option>
+                        <option value="худи">Худи</option>
+                        <option value="джинсы">Джинсы</option>
+                        <option value="обувь">Обувь</option>
+                    </select>
+                    <select id="sort-filter" class="filter-select">
+                        <option value="">Сортировка</option>
+                        <option value="price-asc">Цена ↑</option>
+                        <option value="price-desc">Цена ↓</option>
+                    </select>
+                </div>
+            </div>
+            <div class="products-grid" id="catalog-grid"></div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer__inner">
+                <div class="footer__info">
+                    <h3>Urban Street</h3>
+                    <p>Email: info@urbanstreet.ru</p>
+                    <p>Телефон: +7 (999) 123-45-67</p>
+                </div>
+                <div class="footer__nav">
+                    <h4>Навигация</h4>
+                    <ul><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li><a href="cart.html">Корзина</a></li></ul>
+                </div>
+            </div>
+            <div class="footer__bottom"><p>© 2026 Urban Street. Дипломный проект</p></div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
